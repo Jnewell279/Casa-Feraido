@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         redirectBecauseError("Please enter both a username and password.");
     }
 
-    // 1. Fetch the user row from the database FIRST
+    
     $sql = "SELECT * FROM users WHERE username = :user LIMIT 1";
     $stmt = $pdo->prepare($sql);
     $stmt->execute([":user" => $user]);
