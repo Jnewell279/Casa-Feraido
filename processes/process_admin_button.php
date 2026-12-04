@@ -1,5 +1,3 @@
-<link rel="stylesheet" href="../css/stylesheet.css">
-
 <?php
 if (isset($_SESSION['username'])){
     $sql = "SELECT is_admin FROM users where username = :user";
