@@ -117,7 +117,7 @@ body{
 .body_signup_col{
     display:grid;
     grid-template-columns: 7vw 85.5vw 7vw;
-    height: 51.5vh;
+    height: 50%;
 }
 .body_signup_form{
     display:flex;
@@ -133,10 +133,15 @@ body{
     justify-content: center;
     align-items: center;
     border:solid;
+    margin-left:15px;
 }
 .signup_form_submit{
     height: 50px;
     width: 60vw;
+}
+.body_signup_label {
+  display: block;
+  margin-bottom: 5px;
 }
 /*housing display styling*/
 .card-grid {
