@@ -15,7 +15,7 @@ foreach($stmt as $row):
                     <input list="home_names" name="house_name" placeholder="House Name" class="booking_property" required>
                     <datalist id="home_names">
                         <?php foreach ($houses as $house): ?>
-                            <option value="<?= htmlspecialchars($house) ?>">
+                            <option value="<?= htmlspecialchars($house); ?>">
                         <?php endforeach; ?>
                     </datalist>
 
